@@ -1,0 +1,127 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 780" width="1200" height="780" role="img" aria-labelledby="flow-title flow-desc" lang="zh-CN">
+  <title id="flow-title">ServicePilot 核心业务流程</title>
+  <desc id="flow-desc">消费者提问后，系统结合会话上下文识别意图，检索生效知识，再进行工具判断与回复审查。系统可以直接回复或追问信息，也可以转人工，由客服接管会话和跟进工单。</desc>
+  <defs>
+    <pattern id="dot-grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="5" cy="5" r="1.1" fill="#D9E6EE"/>
+    </pattern>
+    <marker id="flow-arrow" viewBox="0 0 15 16" markerWidth="15" markerHeight="16" refX="14" refY="8" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1 14 8 1 15Z" fill="#586F85"/>
+    </marker>
+    <style>
+      .label {
+        fill: #14233B;
+        font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", system-ui, sans-serif;
+        font-size: 32px;
+        font-weight: 650;
+      }
+      .card { fill: #FFF; stroke: #CFDFE9; stroke-width: 2; }
+      .well { fill: #EDF3F8; }
+      .icon {
+        fill: none;
+        stroke: #486378;
+        stroke-width: 2.5;
+        stroke-linecap: round;
+        stroke-linejoin: round;
+      }
+      .focus-card { fill: #E9F6F3; stroke: #A3CFC5; }
+      .focus-well { fill: #D4EBE5; }
+      .focus-icon { stroke: #0F766E; }
+      .human-card { fill: #FFF4E3; stroke: #E7CAA2; }
+      .human-well { fill: #F8E7CE; }
+      .human-icon { stroke: #9A5A18; }
+      .connector {
+        fill: none;
+        stroke: #586F85;
+        stroke-width: 4;
+        stroke-linejoin: round;
+      }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="778" rx="28" fill="#F8FAFC" stroke="#D9E3EA" stroke-width="1.5"/>
+  <rect x="29" y="29" width="1142" height="722" rx="16" fill="url(#dot-grid)"/>
+
+  <g aria-hidden="true">
+    <path class="connector" marker-end="url(#flow-arrow)" d="M600 118V150"/>
+    <path class="connector" marker-end="url(#flow-arrow)" d="M600 232V264"/>
+    <path class="connector" marker-end="url(#flow-arrow)" d="M600 346V378"/>
+    <path class="connector" d="M600 460V502"/>
+    <path class="connector" marker-end="url(#flow-arrow)" d="M600 502H340V544"/>
+    <path class="connector" marker-end="url(#flow-arrow)" d="M600 502H860V544"/>
+    <path class="connector" marker-end="url(#flow-arrow)" d="M860 626V658"/>
+  </g>
+
+  <g transform="translate(330 40)">
+    <rect class="card" width="540" height="78" rx="18"/>
+    <rect class="well" x="16" y="13" width="52" height="52" rx="13"/>
+    <g class="icon" transform="translate(25 22)" aria-hidden="true">
+      <path d="M8 5h18a3 3 0 0 1 3 3v13a3 3 0 0 1-3 3H16l-8 6v-6a3 3 0 0 1-3-3V8a3 3 0 0 1 3-3Z"/>
+      <path d="M11 12h12m-12 6h8"/>
+    </g>
+    <text class="label" x="86" y="50">消费者提问</text>
+  </g>
+
+  <g transform="translate(330 154)">
+    <rect class="card" width="540" height="78" rx="18"/>
+    <rect class="well" x="16" y="13" width="52" height="52" rx="13"/>
+    <g class="icon" transform="translate(25 22)" aria-hidden="true">
+      <path d="M17 10v6m-9 9v-6a3 3 0 0 1 3-3h12a3 3 0 0 1 3 3v6"/>
+      <circle cx="17" cy="7" r="3"/>
+      <circle cx="8" cy="28" r="3"/>
+      <circle cx="26" cy="28" r="3"/>
+    </g>
+    <text class="label" x="86" y="50">会话上下文与意图路由</text>
+  </g>
+
+  <g transform="translate(330 268)">
+    <rect class="card" width="540" height="78" rx="18"/>
+    <rect class="well" x="16" y="13" width="52" height="52" rx="13"/>
+    <g class="icon" transform="translate(25 22)" aria-hidden="true">
+      <path d="M17 9v19m0-19C13 6 9 5 4 7v18c5-2 9-1 13 3 4-4 8-5 13-3V7c-5-2-9-1-13 2Z"/>
+      <path d="m21 16 2 2 4-5"/>
+    </g>
+    <text class="label" x="86" y="50">检索生效知识</text>
+  </g>
+
+  <g transform="translate(330 382)">
+    <rect class="card focus-card" width="540" height="78" rx="18"/>
+    <rect class="well focus-well" x="16" y="13" width="52" height="52" rx="13"/>
+    <g class="icon focus-icon" transform="translate(25 22)" aria-hidden="true">
+      <path d="M17 4 28 8v8c0 7-4.5 11.5-11 15C10.5 27.5 6 23 6 16V8Z"/>
+      <path d="m12 17 3 3 7-7"/>
+    </g>
+    <text class="label" x="86" y="50">工具判断与回复审查</text>
+  </g>
+
+  <g transform="translate(146 548)">
+    <rect class="card" width="388" height="78" rx="18"/>
+    <rect class="well focus-well" x="16" y="13" width="52" height="52" rx="13"/>
+    <g class="icon focus-icon" transform="translate(25 22)" aria-hidden="true">
+      <path d="m15 7-9 9 9 9m-9-9h13a8 8 0 0 1 8 8v3"/>
+    </g>
+    <text class="label" x="86" y="50">回复或追问</text>
+  </g>
+
+  <g transform="translate(666 548)">
+    <rect class="card human-card" width="388" height="78" rx="18"/>
+    <rect class="well human-well" x="16" y="13" width="52" height="52" rx="13"/>
+    <g class="icon human-icon" transform="translate(25 22)" aria-hidden="true">
+      <path d="M5 20v-4a12 12 0 0 1 24 0v7a6 6 0 0 1-6 6h-5"/>
+      <rect x="5" y="16" width="6" height="8" rx="2"/>
+      <rect x="23" y="16" width="6" height="8" rx="2"/>
+    </g>
+    <text class="label" x="86" y="50">转人工</text>
+  </g>
+
+  <g transform="translate(666 662)">
+    <rect class="card" width="388" height="78" rx="18"/>
+    <rect class="well human-well" x="16" y="13" width="52" height="52" rx="13"/>
+    <g class="icon human-icon" transform="translate(25 22)" aria-hidden="true">
+      <rect x="7" y="7" width="20" height="23" rx="3"/>
+      <rect x="12" y="4" width="10" height="6" rx="2" fill="#F8E7CE"/>
+      <path d="m12 20 3 3 7-7"/>
+    </g>
+    <text class="label" x="86" y="50">客服接管与工单</text>
+  </g>
+</svg>

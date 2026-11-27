@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 818" width="1200" height="818" role="img" aria-labelledby="title description" lang="zh-CN">
+  <title id="title">ServicePilot 系统架构</title>
+  <desc id="description">客服工作台和体验用户端共用 React / Vinext，通过 App Router API 分别调用客服业务和 Agent 编排。两个模块均访问 D1 / SQLite。Agent 编排还单独调用模型网关进行生成和嵌入。</desc>
+
+  <defs>
+    <pattern id="grid" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="13" cy="13" r="1.15" fill="#D9E3EA"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 14 14" markerWidth="14" markerHeight="14" refX="12" refY="7" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1.5 13 7 1 12.5Z" fill="#586F85"/>
+    </marker>
+    <style>
+      text { font-family: "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", "Hiragino Sans GB", "Heiti SC", system-ui, sans-serif; }
+      .card { fill: #FFF; stroke: #CFDFE9; stroke-width: 2; }
+      .depth { fill: #E8EFF4; }
+      .label { fill: #14233B; font-size: 30px; font-weight: 700; }
+      .detail { fill: #51657A; font-size: 25px; font-weight: 500; }
+      .connector { fill: none; stroke: #586F85; stroke-width: 4; stroke-linejoin: round; stroke-linecap: round; }
+      .tip { marker-end: url(#arrow); }
+      .tile { fill: #EDF3F8; }
+      .icon { fill: none; stroke: #486378; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+      .focus-icon { stroke: #0F766E; }
+    </style>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="816" rx="28" fill="#F8FAFC" stroke="#D9E3EA" stroke-width="1.5"/>
+  <rect x="40" y="32" width="1120" height="754" rx="22" fill="url(#grid)"/>
+
+  <g class="connector" aria-hidden="true">
+    <path d="M413 142V174H787V142"/>
+    <path class="tip" d="M600 174V200"/>
+    <path class="tip" d="M600 288V333"/>
+    <path d="M600 421V467H230"/>
+    <path class="tip" d="M230 467V509"/>
+    <path class="tip" d="M600 467V509"/>
+    <path class="tip" d="M768 570H868"/>
+    <path d="M230 626V661H600V626"/>
+    <path class="tip" d="M415 661V690"/>
+    <g fill="#586F85" stroke="none">
+      <circle cx="600" cy="174" r="4.25"/>
+      <circle cx="600" cy="467" r="4.25"/>
+      <circle cx="415" cy="661" r="4.25"/>
+    </g>
+  </g>
+
+  <g transform="translate(258 54)">
+    <rect class="depth" y="4" width="310" height="88" rx="20"/>
+    <rect class="card" width="310" height="88" rx="20"/>
+    <rect class="tile" x="36" y="18" width="52" height="52" rx="13"/>
+    <g class="icon" transform="translate(62 44)">
+      <rect x="-13" y="-11" width="26" height="19" rx="3"/>
+      <path d="M-5 13H5M0 8V13M-8-5H-3M-8 1H5"/>
+    </g>
+    <text class="label" x="107" y="55">客服工作台</text>
+  </g>
+
+  <g transform="translate(632 54)">
+    <rect class="depth" y="4" width="310" height="88" rx="20"/>
+    <rect class="card" width="310" height="88" rx="20"/>
+    <rect class="tile" x="36" y="18" width="52" height="52" rx="13"/>
+    <g class="icon" transform="translate(62 44)">
+      <rect x="-8.5" y="-14" width="17" height="28" rx="4"/>
+      <path d="M-2-9H2M-1 9H1"/>
+    </g>
+    <text class="label" x="107" y="55">体验用户端</text>
+  </g>
+
+  <g transform="translate(410 204)">
+    <rect class="depth" y="4" width="380" height="84" rx="20"/>
+    <rect class="card" width="380" height="84" rx="20"/>
+    <rect class="tile" x="44" y="16" width="52" height="52" rx="13"/>
+    <g class="icon" transform="translate(70 42)">
+      <rect x="-14" y="-11" width="28" height="22" rx="4"/>
+      <path d="M-14-4H14M-9-7.5H-8M-3-7.5H-2M-3 0-7 4-3 7M3 0 7 4 3 7"/>
+    </g>
+    <text class="label" x="116" y="53">React / Vinext</text>
+  </g>
+
+  <g transform="translate(410 337)">
+    <rect class="depth" y="4" width="380" height="84" rx="20"/>
+    <rect class="card" width="380" height="84" rx="20"/>
+    <rect class="tile" x="44" y="16" width="52" height="52" rx="13"/>
+    <g class="icon" transform="translate(70 42)">
+      <path d="M-8-7-14 0-8 7M8-7 14 0 8 7M4-11-4 11"/>
+    </g>
+    <text class="label" x="116" y="53">App Router API</text>
+  </g>
+
+  <g transform="translate(66 514)">
+    <rect class="depth" y="4" width="328" height="112" rx="20"/>
+    <rect class="card" width="328" height="112" rx="20"/>
+    <rect class="tile" x="27" y="30" width="52" height="52" rx="13"/>
+    <g class="icon" transform="translate(53 56)">
+      <path d="M-13-6A4 4 0 0 1-9-10H9A4 4 0 0 1 13-6V4A4 4 0 0 1 9 8H-2L-9 13V8A4 4 0 0 1-13 4Z"/>
+      <path d="M-7-3H7M-7 2H3"/>
+    </g>
+    <text class="label" x="98" y="49">客服业务</text>
+    <text class="detail" x="98" y="82">会话 · 工单 · 知识</text>
+  </g>
+
+  <g transform="translate(432 514)">
+    <rect x="0" y="4" width="336" height="112" rx="20" fill="#DAEDE8"/>
+    <rect x="0" y="0" width="336" height="112" rx="20" fill="#E9F6F3" stroke="#75AAA1" stroke-width="2"/>
+    <rect x="27" y="30" width="52" height="52" rx="13" fill="#D5EEE8"/>
+    <g class="icon focus-icon" transform="translate(53 56)">
+      <rect x="-4" y="-13" width="8" height="8" rx="2"/>
+      <rect x="-14" y="5" width="8" height="8" rx="2"/>
+      <rect x="6" y="5" width="8" height="8" rx="2"/>
+      <path d="M0-5V0M-10 5V0H10V5"/>
+    </g>
+    <text class="label" x="98" y="49" style="fill:#145752">Agent 编排</text>
+    <text class="detail" x="98" y="82" style="fill:#365E5B">检索 · 工具 · 审查</text>
+  </g>
+
+  <g transform="translate(872 514)">
+    <rect class="depth" y="4" width="262" height="112" rx="20"/>
+    <rect class="card" width="262" height="112" rx="20"/>
+    <rect class="tile" x="25" y="30" width="52" height="52" rx="13"/>
+    <g class="icon" transform="translate(51 56)">
+      <path d="M-4-13-1-5 7-2-1 1-4 9-7 1-15-2-7-5Z"/>
+      <path d="M9 3 11 8 16 10 11 12 9 17 7 12 2 10 7 8Z"/>
+    </g>
+    <text class="label" x="94" y="49">模型网关</text>
+    <text class="detail" x="94" y="82">生成 · 嵌入</text>
+  </g>
+
+  <g transform="translate(245 694)">
+    <rect class="depth" y="4" width="340" height="84" rx="20"/>
+    <rect class="card" width="340" height="84" rx="20"/>
+    <rect class="tile" x="54" y="16" width="52" height="52" rx="13"/>
+    <g class="icon" transform="translate(80 42)">
+      <ellipse cx="0" cy="-8" rx="12" ry="4.5"/>
+      <path d="M-12-8V8C-12 10.5-6.6 13 0 13S12 10.5 12 8V-8M-12 0C-12 2.5-6.6 4.5 0 4.5S12 2.5 12 0"/>
+    </g>
+    <text class="label" x="125" y="53">D1 / SQLite</text>
+  </g>
+</svg>
